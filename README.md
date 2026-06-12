@@ -1,16 +1,17 @@
-## Hi there 👋
+# Salut, moi c'est Théo 👋
 
-<!--
-**Theottt/Theottt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+En apprentissage des bases en programmation (C, Python, projets personnels)
 
-Here are some ideas to get you started:
+## 🛠️ Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+## 📌 Projets mis en avant
+
+- Epitech-Jam — Jeu de combat 2D local 2 joueurs réalisé en 48h lors de ma première game jam, développé avec LÖVE2D en Lua.
+
+## 📫 Me contacter
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/[ton-profil])
