@@ -11,6 +11,7 @@ En apprentissage des bases en programmation (C, Python, projets personnels)
 ## 📌 Projets mis en avant
 
 - Epitech-Jam — Jeu de combat 2D local 2 joueurs réalisé en 48h lors de ma première game jam, développé avec LÖVE2D en Lua.
+- Atelier Images — Application Windows de génération et de retouche d’images par IA en local, développée en Python avec ComfyUI, FLUX et Qwen.
 
 ## 📫 Me contacter
 
