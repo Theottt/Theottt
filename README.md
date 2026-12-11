@@ -1,18 +1,14 @@
 # Salut, moi c'est Théo 👋
 
-En apprentissage des bases en programmation (C, Python, projets personnels)
+Étudiant à Epitech (Programme Grande École, 2e année), je construis des jeux et des outils avec l'IA : agents, génération d'images, Roblox.
+
+## 📌 Projets
+- 🎮 **[Break and Steal a Monster](https://www.roblox.com/games/82123688513640/Break-and-Steal-a-Monster)**, jeu Roblox complet (Luau), conçu et développé avec des agents IA
+- 🎨 **[Atelier Images](https://github.com/Theottt/Atelier-Images)**, génération et retouche d'images par IA en local (Python, ComfyUI, FLUX, Qwen)
+- ⚔️ **[Epitech Jam](https://github.com/Theottt/Epitech-Jam)**, jeu de combat 2D réalisé en 48 h (LÖVE2D, Lua)
 
 ## 🛠️ Stack
+Python · C · Lua/Luau · Roblox Studio · ComfyUI · Claude Code · CrewAI · Ollama · Git · Docker
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-## 📌 Projets mis en avant
-
-- Epitech-Jam — Jeu de combat 2D local 2 joueurs réalisé en 48h lors de ma première game jam, développé avec LÖVE2D en Lua.
-- Atelier Images — Application Windows de génération et de retouche d’images par IA en local, développée en Python avec ComfyUI et les modèles d'IA open source FLUX et Qwen.
-
-## 📫 Me contacter
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theo-roger/)
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/theo-roger/)
